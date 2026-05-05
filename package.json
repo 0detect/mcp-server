@@ -1,0 +1,43 @@
+{
+  "name": "0detect-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol (stdio) server for the 0detect Local HTTP API — profiles, proxies, and tags from MCP clients",
+  "type": "module",
+  "main": "src/index.ts",
+  "engines": {
+    "node": ">= 22.0.0"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "mcp": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --import tsx src/api.test.ts",
+    "test:watch": "node --test --watch --import tsx src/api.test.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "0detect",
+    "antidetect",
+    "browser-profile",
+    "stdio"
+  ],
+  "license": "MIT",
+  "author": "Green Advex Technology LLC",
+  "files": [
+    "LICENSE",
+    "src"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.17",
+    "prettier": "3.8.3",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
